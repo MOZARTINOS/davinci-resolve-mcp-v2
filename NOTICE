@@ -1,0 +1,32 @@
+DaVinci Resolve MCP — v2 architecture rebuild
+=============================================
+
+This project is a derivative work, distributed under the MIT License (see LICENSE).
+
+Upstream / original work
+-------------------------
+  davinci-resolve-mcp
+  https://github.com/samuelgursky/davinci-resolve-mcp
+  Copyright (c) 2025 DaVinci Resolve MCP Contributors (author: Samuel Gursky)
+  Licensed under the MIT License.
+
+  The upstream project provides the DaVinci Resolve Scripting API coverage and the
+  legacy granular server (src/resolve_mcp_server.py). Its original README is preserved
+  in this repository as README.upstream.md.
+
+Modifications in this fork (v2 layer)
+-------------------------------------
+  Copyright (c) 2026 MOZARTINOS
+
+  - Modular tool architecture (src/tools/*, slim src/server.py)
+  - Confirm-gate safety layer (src/tools/_safety.py)
+  - Resilient lazy Resolve connection with stale-handle recovery
+  - New capability modules built on round-trippable formats:
+      fusion_animator       (Fusion node-graph keyframing)
+      timeline_transitions  (FCPXML round-trip)
+      subtitles_styled      (.ass -> Text+ macro translation)
+
+Third-party
+-----------
+  DaVinci Resolve and its Scripting API are products of Blackmagic Design.
+  This project is not affiliated with or endorsed by Blackmagic Design.

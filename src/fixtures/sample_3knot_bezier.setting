@@ -1,0 +1,24 @@
+{
+    Tools = ordered() {
+        Transform1 = Transform {
+            Inputs = {
+                Center = Input { Value = { 0.5, 0.5 } },
+                Size = Input {
+                    SourceOp = "Transform1Size",
+                    Source = "Value",
+                },
+            },
+            ViewInfo = OperatorInfo { Pos = { 0, 0 } },
+        },
+        Transform1Size = BezierSpline {
+            SplineColor = { Red = 225, Green = 255, Blue = 0 },
+            CtrlWZoom = false,
+            KeyFrames = {
+                [0.0] = { 1.0, LH = { 0.0, 1.0 }, RH = { 8.333, 1.0 }, Flags = { Linear = true } },
+                [25.0] = { 1.2, LH = { 16.667, 1.2 }, RH = { 33.333, 1.2 }, Flags = { Smooth = true } },
+                [50.0] = { 1.0, LH = { 41.667, 1.0 }, RH = { 50.0, 1.0 }, Flags = { Linear = true } },
+            },
+        },
+    },
+    ActiveTool = "Transform1"
+}
